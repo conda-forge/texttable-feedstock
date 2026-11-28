@@ -1,6 +1,6 @@
 {% set name = "texttable" %}
-{% set version = "1.7.3" %}
-{% set sha256 = "ff99aa7562c6cbcd0982cb6fae9145126b19878182496cdc46b8d6816721c5da" %}
+{% set version = "1.7.4" %}
+{% set sha256 = "b5191c88819aa3a6ef1ffdc22cf80cec773692aee9368a8f44f3471902cab9a0" %}
 
 package:
   name: {{ name|lower }}
@@ -33,9 +33,9 @@ test:
 
 about:
   home: https://github.com/foutaise/texttable/
-  license: LGPL-3.0-only
-  license_family: LGPL
-  license_file: {{ environ["RECIPE_DIR"] }}/LICENSE
+  license: MIT
+  license_family: MIT
+  license_file: LICENSE
   summary: Python module for creating simple ASCII tables
   description: texttable is a module to generate a formatted text table, using ASCII characters.
   doc_url: https://github.com/foutaise/texttable#documentation
