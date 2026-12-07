@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/texttable-feeds
 
 Home: https://github.com/foutaise/texttable/
 
-Package license: LGPL-3.0-only
+Package license: MIT
 
 Summary: Python module for creating simple ASCII tables
 
