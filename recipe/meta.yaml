@@ -1,6 +1,6 @@
 {% set name = "texttable" %}
-{% set version = "1.7.7" %}
-{% set sha256 = "051b04e9f15b8c778189b035e9e204aaad234de04d41e09df9cc0102abcc85aa" %}
+{% set version = "1.7.8" %}
+{% set sha256 = "bfd1c41b70b793c994ac987a7b2a89628f7b3f8f1bfae5f125d8303d0e73521d" %}
 
 package:
   name: {{ name|lower }}
